@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Línea de tiempo · Congreso NEXT 2026 · UTXJ</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#timeline">Saltar a la línea de tiempo</a>
+
+<nav class="nav">
+  <div class="outer navinner">
+    <div class="navbrand">
+      <span class="brandmark" aria-hidden="true"></span>
+      <div><span class="brandtitle">NEXT 2026</span><span class="brandsub">LÍNEA DE TIEMPO · UTXJ</span></div>
+    </div>
+    <div class="navright noprint">
+      <a href="#timeline" class="textbutton">Programa</a>
+      <a href="#reflexiones" class="textbutton">Reflexiones</a>
+      <a href="#archify" class="textbutton">Prompt Archify</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="outer heroinner">
+    <div class="herotext">
+      <p class="kicker">2.º Congreso Internacional · 23 al 27 de noviembre de 2026</p>
+      <h1>CONGRESO NEXT 2026</h1>
+      <p class="herosub">Universidad Tecnológica de Xicotepec de Juárez</p>
+      <p class="herolead">Línea de tiempo interactiva de actividades, evidencias y aprendizaje.</p>
+      <div class="profile" id="profileBox">
+        <label>Alumno(a) <input id="pfName" data-profile="name" value="Adrian Rios Gomez" placeholder="Tu nombre"></label>
+        <label>Matrícula <input id="pfId" data-profile="id" value="240165" placeholder="Matrícula"></label>
+        <label>Carrera <input data-profile="career" value="ITIID" title="Ingeniería en Tecnologías de la Información e Innovación Digital"></label>
+        <label>Cuatrimestre / grupo <input data-profile="group" value="7.º cuatrimestre"></label>
+      </div>
+    </div>
+    <img class="herologo" src="assets/img/logo-next-2026.png" alt="Logo 2.º Congreso Internacional NEXT UTXJ 2026">
+  </div>
+</header>
+
+<main class="outer">
+  <section class="stats" aria-label="Resumen">
+    <div class="stat"><span class="statnum" id="stTotal">0</span><span class="stattext">Actividades</span></div>
+    <div class="stat ok"><span class="statnum" id="stAsisti">0</span><span class="stattext">Asistencias confirmadas</span></div>
+    <div class="stat warn"><span class="statnum" id="stCerrada">0</span><span class="stattext">Entrada cerrada</span></div>
+    <div class="stat bad"><span class="statnum" id="stFalta">0</span><span class="stattext">Inasistencia / retardo</span></div>
+    <div class="stat ev"><span class="statnum" id="stEvid">0</span><span class="stattext">Evidencias cargadas</span></div>
+  </section>
+
+  <section class="toolbar noprint" aria-label="Filtros y herramientas">
+    <div class="search">
+      <input type="search" id="search" placeholder="Buscar actividad, ponente o lugar…" aria-label="Buscar actividades">
+    </div>
+    <div class="chips" id="dayFilters" role="group" aria-label="Filtrar por día"></div>
+    <div class="chips" id="statusFilters" role="group" aria-label="Filtrar por estado"></div>
+    <div class="tools">
+      <button class="btn light" id="exportBtn" title="Descargar respaldo completo (notas + evidencias)">⭳ Exportar JSON</button>
+      <button class="btn light" id="exportCsvBtn" title="Descargar tabla de actividades">⭳ CSV</button>
+      <button class="btn light" id="importBtn">⭱ Importar</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button class="btn primary" id="printBtn">🖶 Imprimir / PDF</button>
+    </div>
+    <p class="showing" id="showing" aria-live="polite"></p>
+  </section>
+
+  <section id="timeline" class="timeline" aria-label="Línea de tiempo de actividades"></section>
+
+  <section id="reflexiones" class="reflections">
+    <h2>Mis reflexiones sobre el Congreso</h2>
+    <p class="muted">Estos apartados son tu reflexión personal: escríbelos con tus propias palabras. Se guardan automáticamente en este navegador.</p>
+    <div class="reflgrid">
+      <article class="panel refl">
+        <p class="refltag">A</p><h3>Mis conclusiones</h3>
+        <ul class="guide"><li>¿Qué me dejó el Congreso NEXT 2026?</li><li>¿Cuál fue su aportación a mi formación profesional?</li></ul>
+        <textarea data-global="conclusiones" rows="8" placeholder="Escribe aquí tus conclusiones…"></textarea>
+      </article>
+      <article class="panel refl">
+        <p class="refltag">B</p><h3>Mis puntos de interés</h3>
+        <ul class="guide"><li>¿Qué temas, tecnologías, conferencias o talleres llamaron más mi atención?</li><li>¿Por qué?</li></ul>
+        <textarea data-global="intereses" rows="8" placeholder="Escribe aquí tus puntos de interés…"></textarea>
+      </article>
+      <article class="panel refl">
+        <p class="refltag">C</p><h3>Mi meta personal</h3>
+        <ul class="guide"><li>¿Qué quiero aprender, mejorar o desarrollar?</li><li>¿Para cuándo y cómo sabré que lo logré?</li></ul>
+        <textarea data-global="meta" rows="6" placeholder="Escribe aquí tu meta personal…"></textarea>
+        <label class="small">Fecha objetivo <input data-global="metaFecha" placeholder="p. ej. abril de 2027"></label>
+      </article>
+    </div>
+  </section>
+
+  <section id="archify" class="panel archify">
+    <h2>Prompt utilizado para la creación de la línea de tiempo en Archify</h2>
+    <p class="muted">Pega aquí el prompt exacto que utilizaste en Archify.</p>
+    <textarea data-global="promptArchify" rows="8" class="mono" placeholder="Pega aquí tu prompt…"></textarea>
+  </section>
+
+  <section class="panel credits">
+    <img src="assets/img/identidad-next-2026.png" alt="Identidad institucional presente en el programa oficial del Congreso NEXT 2026">
+    <p class="muted small">Programa, ponentes, horarios y estados de asistencia según el registro del Congreso NEXT 2026. Las evidencias, notas y reflexiones se guardan solo en este navegador (IndexedDB / localStorage); usa <strong>Exportar JSON</strong> para respaldarlas.</p>
+  </section>
+</main>
+
+<footer class="footer"><div class="outer">Congreso NEXT 2026 · Universidad Tecnológica de Xicotepec de Juárez</div></footer>
+
+<!-- Selector de archivos compartido -->
+<input type="file" id="evFile" accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf" multiple hidden>
+<input type="file" id="photoFile" accept="image/jpeg,image/png,image/webp" hidden>
+
+<div class="modal" id="modal" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modalhead">
+      <div><p class="kicker" id="modalKicker"></p><h2 id="modalTitle"></h2></div>
+      <button class="iconbtn" id="closeModal" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="modalbody" id="modalBody"></div>
+    <div class="modalfoot" id="modalFoot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/notas.js"></script>
+<script src="js/evidencias.js"></script>
+<script src="js/reflexiones.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

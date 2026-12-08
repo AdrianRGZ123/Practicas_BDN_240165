@@ -74,5 +74,7 @@ window.NEXT_NOTE_QUESTIONS = [
   { key: "aprendi",   label: "¿Qué aprendí?" },
   { key: "tema",      label: "¿Qué tema me llamó la atención?" },
   { key: "carrera",   label: "¿Cómo se relaciona con mi carrera?" },
-  { key: "aplicar",   label: "¿Qué conocimientos puedo aplicar en mis proyectos?" }
+  { key: "aplicar",   label: "¿Qué conocimientos puedo aplicar en mis proyectos?" },
+  { key: "conclusiones", label: "Mis conclusiones" },
+  { key: "interes",   label: "Mis puntos de interés" }
 ];

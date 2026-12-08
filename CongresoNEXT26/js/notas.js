@@ -113,3 +113,58 @@ window.NEXT_NOTE_DRAFTS = {
     aplicar: "Revisar periódicamente mis metas y avances, priorizar lo importante y organizar mejor mi tiempo en proyectos y estudios."
   }
 };
+
+/* Mis conclusiones y mis puntos de interés por cada conferencia y taller. */
+(() => {
+  const C = (conclusiones, interes) => ({ conclusiones, interes });
+  const EXTRA = {
+    "lun23-0900": C("Aunque no pude entrar a la sesión (entrada cerrada), el tema me dejó claro que la IA en español todavía tiene mucho por desarrollar y que hay oportunidad para quienes trabajemos con nuestro propio idioma.",
+      "Me interesó saber cómo se entrenan los modelos de lenguaje con textos en español y cómo se manejan las variantes regionales, porque son las que usan los usuarios de mis proyectos."),
+    "lun23-1000": C("La IA no es neutral: refleja los datos con los que se entrena. Como desarrollador tengo la responsabilidad de revisar sesgos, ser transparente y pensar en todos los usuarios, no solo en la mayoría.",
+      "Me llamaron la atención los ejemplos de sesgos algorítmicos y la idea de representación equitativa, porque muestran que un error en los datos puede afectar a personas reales."),
+    "lun23-1100": C("No pude entrar a la sesión, pero el mensaje del tema es claro: la IA no viene a quitar el futuro, sino a cambiar la forma de trabajar. El que aprende a usarla tiene ventaja.",
+      "Me interesan los agentes de IA y cómo pueden automatizar tareas completas, no solo responder preguntas."),
+    "lun23-1300": C("El eslabón más débil de la seguridad casi siempre es la persona. De nada sirve un sistema bien protegido si alguien entrega su contraseña por un engaño.",
+      "Me interesaron los casos de ingeniería social en México (llamadas, mensajes y correos falsos) y cómo reconocer las señales de un engaño."),
+    "lun23-1400": C("Escuchar la experiencia de alguien que trabajó en Google y emprendió en IA me hizo ver que el camino profesional se construye con curiosidad, preguntas y responsabilidad con lo que se crea.",
+      "Me interesó el formato de preguntas abiertas y sus consejos sobre cómo prepararse para trabajar en empresas de tecnología y emprender con IA responsable."),
+    "lun23-1500": C("La IA ya es parte del día a día de los desarrolladores, pero funciona mejor como apoyo: hay que revisar, entender y probar el código que genera.",
+      "Me interesaron los ejemplos de herramientas de IA usadas en proyectos reales y cómo se integran al flujo de trabajo de un equipo de desarrollo."),
+    "lun23-1600": C("No pude entrar a la sesión, pero el tema muestra cómo la robótica, el lenguaje natural y el aprendizaje se combinan para crear sistemas más inteligentes.",
+      "Me interesa la idea de enseñarle a un robot con demostraciones y comandos de voz, y cómo se conecta con proyectos de IoT y automatización."),
+    "lun23-1700": C("No pude entrar a la sesión, pero entiendo que los datos solo valen si ayudan a tomar mejores decisiones; por eso es importante organizarlos y presentarlos bien.",
+      "Me interesa cómo pasar de una base de datos a indicadores y tableros, ya que se relaciona con lo que veo en Bases de Datos en la Nube."),
+    "mie25-0900": C("La IA y los ambientes virtuales pueden apoyar a la medicina y la rehabilitación con mediciones más precisas que la observación a simple vista.",
+      "Me llamó la atención cómo se captura y analiza el movimiento de una persona al caminar y se convierte en datos útiles para un diagnóstico."),
+    "mie25-0950": C("La IA avanza muy rápido y ya está en casi todas las áreas, pero todavía tiene límites. Hay que conocer tanto lo que puede hacer como lo que no.",
+      "Me interesó el panorama general de la IA generativa y hacia dónde se dirige en los próximos años."),
+    "mie25-1040": C("La IA también la usan los atacantes, así que la seguridad informática tiene que evolucionar al mismo ritmo. Proteger los sistemas es parte de desarrollarlos.",
+      "Me interesaron las nuevas amenazas que aparecen con la IA y las buenas prácticas para proteger redes, aplicaciones y bases de datos."),
+    "mie25-1200": C("El Machine Learning puede ayudar a detectar enfermedades y apoyar a los médicos, siempre que los datos sean de calidad y los resultados se validen.",
+      "Me interesaron las aplicaciones reales en salud y cómo se entrena un modelo a partir de datos clínicos."),
+    "mie25-1250": C("La IA no reemplaza al médico, lo complementa. El diagnóstico aumentado por IA puede hacer la atención más rápida y precisa.",
+      "Me llamó la atención el concepto de “diagnóstico aumentado” y cómo la IA puede analizar imágenes médicas como apoyo al especialista."),
+    "mie25-1340": C("La IA puede ayudar a detectar problemas de salud que muchas veces pasan desapercibidos, como la apnea del sueño, usando datos que se registran mientras la persona duerme.",
+      "Me interesó cómo se analizan señales del cuerpo con IA para detectar la apnea obstructiva de forma más accesible."),
+    "jue26-0900": C("La ventaja profesional no depende de dónde empiezas, sino de lo que construyes con constancia, disciplina y aprendizaje continuo.",
+      "Me interesó su historia de empezar desde cero y los consejos para diferenciarse y aprovechar las oportunidades."),
+    "jue26-1400": C("Un programa que funciona hoy puede fallar mañana. Las pruebas automatizadas y la observabilidad permiten encontrar errores antes que los usuarios y entender qué pasó cuando algo falla.",
+      "Me interesó trabajar con un caso real (OrbitaKids) y ver en la práctica cómo se escriben pruebas y se usan logs y métricas para encontrar un bug."),
+    "vie27-0900": C("A veces hay que detenerse a pensar hacia dónde vamos en lugar de seguir por inercia. Hacer una pausa también es avanzar.",
+      "Me llamó la atención el mensaje de reflexión sobre las decisiones que tomamos como estudiantes y cómo afectan nuestro futuro."),
+    "vie27-1030": C("Usar IA no es lo mismo que entenderla. Hay que saber cómo funciona, cuáles son sus riesgos y usarla con criterio.",
+      "Me interesó la invitación a cuestionar lo que realmente sabemos de la IA y a usarla de forma consciente."),
+    "vie27-1110": C("Los copilotos de IA pueden ser grandes aliados para aprender a programar, siempre que se usen para entender y no solo para copiar.",
+      "Me interesó cómo se están usando los asistentes de código en el aula y cómo cambia la forma de aprender algoritmos."),
+    "vie27-1245": C("Lo importante no es de qué escuela vienes, sino lo que haces con lo que aprendes. Las oportunidades se ganan con esfuerzo y preparación.",
+      "Me llamó la atención el mensaje de que los estudiantes de universidades regionales podemos competir al mismo nivel que cualquiera."),
+    "vie27-1330": C("El código y los datos van de la mano: las aplicaciones generan datos y los datos permiten construir mejores soluciones.",
+      "Me interesó la relación entre el desarrollo de software y el manejo de datos, que conecta con lo que estudio en bases de datos."),
+    "vie27-1415": C("La innovación no es solo tecnología: también depende de las personas y de los procesos. Un buen producto necesita un buen equipo detrás.",
+      "Me interesó la visión de que entender a las personas y mejorar los procesos es tan importante como el producto final."),
+    "vie27-1500": C("Las empresas ya no trabajan con sistemas aislados, sino con ecosistemas digitales conectados. Saber integrar plataformas es una habilidad clave.",
+      "Me interesó cómo se conectan servicios, plataformas y usuarios para crear valor en un ecosistema digital.")
+  };
+  const D = window.NEXT_NOTE_DRAFTS = window.NEXT_NOTE_DRAFTS || {};
+  for (const id in EXTRA) D[id] = Object.assign({}, D[id], EXTRA[id]);
+})();

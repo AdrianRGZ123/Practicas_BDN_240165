@@ -82,6 +82,8 @@ a:hover { text-decoration: underline; }
 }
 .search input:focus { border-color: var(--line-strong); box-shadow: var(--glow); }
 .search svg { position: absolute; left: 13px; top: 50%; translate: 0 -50%; width: 16px; height: 16px; stroke: var(--muted); fill: none; stroke-width: 2; }
+.top-link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--cyan); font-size: .85rem; font-weight: 600; white-space: nowrap; background: rgba(34, 211, 238, .06); transition: box-shadow .2s, background .2s; }
+.top-link:hover { box-shadow: var(--glow); background: rgba(34, 211, 238, .12); }
 .menu-btn { display: none; background: none; border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 1.1rem; cursor: pointer; }
 
 /* ---------- hero ---------- */
@@ -230,6 +232,7 @@ footer { padding: 30px 20px 50px; text-align: center; color: var(--muted); font-
     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="Buscar tabla, columna, trigger o procedimiento…" autocomplete="off" aria-label="Buscar">
   </label>
+  <a class="top-link" href="CongresoNEXT26/">Congreso NEXT 2026 &rarr;</a>
 </header>
 
 <section class="hero">
